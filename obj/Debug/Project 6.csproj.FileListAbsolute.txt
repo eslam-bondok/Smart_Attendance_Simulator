@@ -1,0 +1,10 @@
+D:\The RoadMap\14 - Programming Using C# - Level 1\Projects\Project 6\bin\Debug\Project 6.exe.config
+D:\The RoadMap\14 - Programming Using C# - Level 1\Projects\Project 6\bin\Debug\Project 6.exe
+D:\The RoadMap\14 - Programming Using C# - Level 1\Projects\Project 6\bin\Debug\Project 6.pdb
+D:\The RoadMap\14 - Programming Using C# - Level 1\Projects\Project 6\obj\Debug\Project 6.csproj.AssemblyReference.cache
+D:\The RoadMap\14 - Programming Using C# - Level 1\Projects\Project 6\obj\Debug\Project_6.Properties.Resources.resources
+D:\The RoadMap\14 - Programming Using C# - Level 1\Projects\Project 6\obj\Debug\Project 6.csproj.GenerateResource.cache
+D:\The RoadMap\14 - Programming Using C# - Level 1\Projects\Project 6\obj\Debug\Project 6.csproj.CoreCompileInputs.cache
+D:\The RoadMap\14 - Programming Using C# - Level 1\Projects\Project 6\obj\Debug\Project 6.exe
+D:\The RoadMap\14 - Programming Using C# - Level 1\Projects\Project 6\obj\Debug\Project 6.pdb
+D:\The RoadMap\14 - Programming Using C# - Level 1\Projects\Project 6\obj\Debug\Project_6.SmartAttendanceSimulator.resources
